@@ -10,7 +10,7 @@
 ### Example
 
 ```csharp
-private void ShowNotification(IDialogService dialogService)
+private void ShowNotificationDialog(IDialogService dialogService)
 {
     string title = "Title";
     string message = "Message";
