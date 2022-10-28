@@ -2,6 +2,8 @@
 
 ![FileSaveDialog001](https://user-images.githubusercontent.com/23732970/198500655-c277db30-4e03-43d8-9534-9cecc19b96e6.png)
 
+## DialogParameters
+
 |No.|名前|型|内容|
 |:---:|:---:|:---:|:---:|
 |①|FileNamePrefixText|string|ファイル名の前に表示されるテキスト|
@@ -26,11 +28,11 @@
 |③|OverwriteConfirmationCancelButtonText|string|Cancel ボタンのテキスト|
 |-|OverwriteConfirmationMessageFunc|Func&lt;string, string&gt;|メッセージ生成関数|
 
-### OverwriteConfirmationMessageFunc
+### OverwriteConfirmationMessageFunc について
 このパラメーターには上書き保存確認 Dialog で表示するメッセージを生成する Func<string, string> を指定します。
 この `Func` には保存するファイルのパスが渡されます。
 
-### Example
+## Example
 
 ```csharp
 private void ShowFileSaveDialog(IDialogService dialogService)
