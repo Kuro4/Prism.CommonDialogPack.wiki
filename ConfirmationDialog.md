@@ -1,0 +1,9 @@
+確認 Dialog です。
+
+![ConfirmationDialog001](https://user-images.githubusercontent.com/23732970/198426241-377c11ab-6794-455d-997e-255d5976b2fb.png)
+
+|No.|名前|型|内容|
+|:---:|:---:|:---:|:---:|
+|①|Message|string|表示するメッセージ|
+|②|OKButtonText|string|OK ボタンのテキスト|
+|③|CancelButtonText|string|Cancel ボタンのテキスト|
