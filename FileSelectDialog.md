@@ -26,7 +26,7 @@ new FileFilter("Excel File (*.xlsx; *.xlsm; *.xls)", ".xlsx", ".xlsm", ".xls"),
 使い方はこんな感じで、Text プロパティの文字列が ComboBox に表示され、Extensions プロパティの文字列が実際にフィルターする拡張子となります。<br/>
 Extensions が空だとフィルターしません。<br/>
 
-ExplorerIcons,TextResource については[ExplorerDialog]を参照してください。
+ExplorerIcons, TextResource については [ExplorerBase](ExplorerBase) を参照してください。
 
 ### Example
 
