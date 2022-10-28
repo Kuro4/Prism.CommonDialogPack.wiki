@@ -50,7 +50,7 @@ private void ShowSingleFileSelectDialog(IDialogService dialogService)
         {
             resultMessage = "File select canceled.";
         }
-        System.Console.WriteLine(resultMessage);
+        Console.WriteLine(resultMessage);
     });
 }
 ```
