@@ -1,8 +1,8 @@
 進捗表示 Dialog です。
 
-## DialogParameters
-
 ![ProgressDialog001](https://user-images.githubusercontent.com/23732970/198503490-baf735e4-7a81-4891-b000-58cf1023b74f.png)
+
+## DialogParameters
 
 |No.|名前|型|内容|
 |:---:|:---:|:---:|:---:|
