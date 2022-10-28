@@ -7,3 +7,28 @@
 |①|Message|string|表示するメッセージ|
 |②|OKButtonText|string|OK ボタンのテキスト|
 |③|CancelButtonText|string|Cancel ボタンのテキスト|
+
+### Example
+
+```csharp
+private void ShowConfirmation(IDialogService dialogService)
+{
+    string title = "Title";
+    string message = "Message";
+    dialogService.ShowConfirmationDialog(title, message, res =>
+    {
+        if (res.Result == ButtonResult.OK)
+        {
+            Console.WriteLine("OK");
+        }
+        else if (res.Result == ButtonResult.Cancel)
+        {
+            Console.WriteLine("Cancel");
+        }
+        else
+        {
+            Console.WriteLine("None");
+        }
+    });
+}
+```
