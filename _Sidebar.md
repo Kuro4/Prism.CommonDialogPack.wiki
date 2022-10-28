@@ -10,3 +10,5 @@
   + [FileSave Dialog](FileSaveDialog)
   + [Progress Dialog](ProgressDialog)
   + [ColorPicker Dialog](ColorPickerDialog)
+* その他
+  + [Dialog を MetroWindow にする](Use-MetroWindow)
