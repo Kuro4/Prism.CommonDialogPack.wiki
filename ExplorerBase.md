@@ -1,5 +1,6 @@
 ファイル、フォルダを表示するエクスプローラーです。<br/>
-[FileSelect Dialog](FileSelectDialog), [FolderSelect Dialog](FolderSelectDialog), [FileSave Dialog](FileSaveDialog)で使用されています。
+[FileSelect Dialog](FileSelectDialog), [FolderSelect Dialog](FolderSelectDialog), [FileSave Dialog](FileSaveDialog) で使用されています。<br/>
+ここでは `ExplorerBase` を使用した Dialog で指定できる `DialogParameters` について解説します。<br/>
 
 ### [ExplorerIcons](https://github.com/Kuro4/Prism.CommonDialogPack/blob/master/Prism.CommonDialogPack/ExplorerIcons.cs)
 このクラスの各プロパティに `System.Windows.Media.ImageSource` 型でアイコンを指定することでエクスプローラー内の各アイコンを変更することができます。
