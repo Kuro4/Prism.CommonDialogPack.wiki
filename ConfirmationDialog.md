@@ -11,7 +11,7 @@
 ### Example
 
 ```csharp
-private void ShowConfirmation(IDialogService dialogService)
+private void ShowConfirmationDialog(IDialogService dialogService)
 {
     string title = "Title";
     string message = "Message";
