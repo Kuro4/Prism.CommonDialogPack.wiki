@@ -5,4 +5,25 @@
 |No.|名前|型|内容|
 |:---:|:---:|:---:|:---:|
 |①|Message|string|表示するメッセージ|
-|②|ButtonText|sgring|ボタンのテキスト|
+|②|ButtonText|string|ボタンのテキスト|
+
+### Example
+
+```csharp
+private void ShowNotification(IDialogService dialogService)
+{
+    string title = "Title";
+    string message = "Message";
+    dialogService.ShowNotificationDialog(title, message, res =>
+    {
+        if (res.Result == ButtonResult.OK)
+        {
+            Console.WriteLine("OK");
+        }
+        else
+        {
+            Console.WriteLine("None");
+        }
+    });
+}
+```
