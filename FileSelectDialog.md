@@ -13,6 +13,8 @@
 |-|TextResource|[Prism.CommonDialogPack.ExplorerBaseTextResource](https://github.com/Kuro4/Prism.CommonDialogPack/blob/master/Prism.CommonDialogPack/ExplorerBaseTextResource.cs)|[ExplorerBase](https://github.com/Kuro4/Prism.CommonDialogPack/blob/master/Prism.CommonDialogPack/ViewModels/ExplorerBaseViewModel.cs) に表示するテキスト|
 |-|CanMultiSelect|bool|複数選択可能かどうか|
 
+ExplorerIcons, TextResource については [ExplorerBase](ExplorerBase) を参照してください。
+
 ### FileFilter
 
 表示するファイルの拡張子にフィルターをかけることができます。。
@@ -25,8 +27,6 @@ new FileFilter("Excel File (*.xlsx; *.xlsm; *.xls)", ".xlsx", ".xlsm", ".xls"),
 
 使い方はこんな感じで、Text プロパティの文字列が ComboBox に表示され、Extensions プロパティの文字列が実際にフィルターする拡張子となります。<br/>
 Extensions が空だとフィルターしません。<br/>
-
-ExplorerIcons, TextResource については [ExplorerBase](ExplorerBase) を参照してください。
 
 ### Example
 
