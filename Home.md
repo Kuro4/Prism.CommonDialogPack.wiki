@@ -6,7 +6,7 @@
 - [[共通|共通]]
 - [[Notification Dialog|NotificationDialog]]
 - [[Confirmation Dialog|ConfirmationDialog]]
-- [[Explorer Dialog|ExplorerDialog]]
+- [[ExplorerBase|ExplorerBase]]
 - [[FileSelect Dialog|FileSelectDialog]]
 - [[FolderSelect Dialog|FolderSelectDialog]]
 - [[FileSave Dialog|FileSaveDialog]]
