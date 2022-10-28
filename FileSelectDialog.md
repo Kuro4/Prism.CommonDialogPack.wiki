@@ -2,6 +2,8 @@
 
 ![FileSelectDialog001](https://user-images.githubusercontent.com/23732970/198430280-7c43a20f-94b5-4d5d-a69f-610a50c54e2b.png)
 
+## DialogParameters
+
 |No.|名前|型|内容|
 |:---:|:---:|:---:|:---:|
 |①|FileNamePrefixText|string|ファイル名の前に表示されるテキスト|
@@ -15,7 +17,7 @@
 
 ExplorerIcons, TextResource については [ExplorerBase](ExplorerBase) を参照してください。
 
-### FileFilter
+### FileFilter について
 
 表示するファイルの拡張子にフィルターをかけることができます。。
 
@@ -28,7 +30,7 @@ new FileFilter("Excel File (*.xlsx; *.xlsm; *.xls)", ".xlsx", ".xlsm", ".xls"),
 使い方はこんな感じで、Text プロパティの文字列が ComboBox に表示され、Extensions プロパティの文字列が実際にフィルターする拡張子となります。<br/>
 Extensions が空だとフィルターしません。<br/>
 
-### Example
+## Example
 
 ```csharp
 private void ShowSingleFileSelectDialog(IDialogService dialogService)
