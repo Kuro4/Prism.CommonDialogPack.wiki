@@ -14,4 +14,4 @@
 - [[ColorPicker Dialog|ColorPickerDialog]]
 
 ## その他
-- Dialog を MetroWindow にする
+- [[Dialog を MetroWindow にする|Use-MetroWindow]]
