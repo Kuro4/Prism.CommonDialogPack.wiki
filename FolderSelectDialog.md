@@ -2,6 +2,8 @@
 
 ![FolderSelectDialog001](https://user-images.githubusercontent.com/23732970/198488374-65021560-e6aa-45b1-97ab-e51e793ab727.png)
 
+## DialogParameters
+
 |No.|名前|型|内容|
 |:---:|:---:|:---:|:---:|
 |①|FolderNamePrefixText|string|ファイル名の前に表示されるテキスト|
@@ -14,7 +16,7 @@
 
 ExplorerIcons, TextResource については [ExplorerBase](ExplorerBase) を参照してください。
 
-### Example
+## Example
 
 ```csharp
 private void ShowSingleFolderSelectDialog(IDialogService dialogService)
