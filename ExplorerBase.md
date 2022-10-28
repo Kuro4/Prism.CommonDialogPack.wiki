@@ -1,5 +1,13 @@
 ファイル、フォルダを表示するエクスプローラーです。<br/>
 [FileSelect Dialog](FileSelectDialog), [FolderSelect Dialog](FolderSelectDialog), [FileSave Dialog](FileSaveDialog) で使用されています。<br/>
+
+## ディレクトリ記憶機能
+ExplorerBase はディレクトリ記憶機能を持っており、最後に表示したディレクトリパスを保存し、次回起動時にそのディレクトリを CurrentDirectory として初期表示します。<br/>
+この機能はデフォルトで有効になっており、`Prism.CommonDialogPack.DialogSettings` の `EnableDirectoryMemoization()` と `DisableDirectoryMemoization()` で有効無効を設定することができます。<br/>
+また、 `SetCurrentDirectoryPath(string path)` を使用すると任意のディレクトリを CurrentDirectory に設定することができます。<br/>
+
+## DialogParameters
+
 ここでは `ExplorerBase` を使用した Dialog で指定できる `DialogParameters` について解説します。<br/>
 
 ### [ExplorerIcons](https://github.com/Kuro4/Prism.CommonDialogPack/blob/master/Prism.CommonDialogPack/ExplorerIcons.cs)
