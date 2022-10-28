@@ -27,3 +27,30 @@ new FileFilter("Excel File (*.xlsx; *.xlsm; *.xls)", ".xlsx", ".xlsm", ".xls"),
 Extensions が空だとフィルターしません。<br/>
 
 ExplorerIcons,TextResource については[ExplorerDialog]を参照してください。
+
+### Example
+
+```csharp
+private void ShowSingleFileSelectDialog(IDialogService dialogService)
+{
+    var param = new DialogParameters()
+    {
+        {DialogParameterNames.Title, "SingleFileSelect" },
+    };
+    dialogService.ShowFileSelectDialog(param, res =>
+    {
+        string resultMessage;
+        if (res.Result == ButtonResult.OK)
+        {
+            resultMessage = res.SelectedPaths != null && res.SelectedPaths.Any()
+                                        ? $"Selected File: {res.SelectedPaths.First()}."
+                                        : "File not selected.";
+        }
+        else
+        {
+            resultMessage = "File select canceled.";
+        }
+        System.Console.WriteLine(resultMessage);
+    });
+}
+```
