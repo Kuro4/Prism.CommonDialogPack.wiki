@@ -1,6 +1,6 @@
 # Welcome to the Prism.CommonDialogPack wiki!
 
-- [[Quick Start|Quick-Start]]
+### [[Quick Start|Quick-Start]]
 
 ## Dialogs
 - 共通
